@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0a0f17;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Barra de navegación */
+.barra-navegacion {
+    background-color: #06141b;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+.contenedor-nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+}
+
+.enlaces-nav {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.enlaces-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.enlaces-nav a:hover {
+    color: #0a84ff;
+}
+
+/* Hero (Inicio) */
+.hero {
+    
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.contenido-hero {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contenido-hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+}
+
+.resaltado {
+    color: #0a84ff;
+}
+
+.subtitulo {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.boton-principal {
+    background-color: #0a84ff;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+/* Secciones */
+.seccion {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 2.1rem;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.fondo-claro {
+    background-color: #253745;
+}
+
+/* Sobre mí */
+.sobre-mi-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.imagen-sobre-mi img {
+    width: 280px;
+    border-radius: 15px;
+    margin-left: 400px;
+}
+
+/* Habilidades */
+.grid-habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-habilidad {
+    background-color: #11212d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Listas */
+.lista-simple li {
+    padding: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* Formación y Motivación */
+.formacion, 
+.texto-motivacion {
+    background-color: #11212d;
+    padding: 35px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: #06141b;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.lista-contacto a {
+    color: #0a84ff;
+}
+
+/* Para móviles */
+@media (max-width: 768px) {
+    .sobre-mi-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contenido-hero h1 {
+        font-size: 2.1rem;
+    }
+}
